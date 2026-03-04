@@ -62,7 +62,7 @@ export default function OptikApp() {
             <Glasses size={24} />
           </div>
           <div>
-            <h1 className="font-bold text-lg leading-tight text-indigo-900">Optik Sejahtera</h1>
+            <h1 className="font-bold text-lg leading-tight text-indigo-900">Optik Sehat</h1>
             <p className="text-xs text-slate-500">Cabang Sudirman</p>
           </div>
         </div>
@@ -85,7 +85,7 @@ export default function OptikApp() {
         <header className="h-16 bg-white border-b border-slate-200 flex items-center justify-between px-4 lg:px-6 shadow-sm z-10 shrink-0">
           <div className="md:hidden flex items-center space-x-2">
             <Glasses className="text-indigo-600" size={24} />
-            <span className="font-bold text-indigo-900">Optik Sejahtera</span>
+            <span className="font-bold text-indigo-900">Optik Sehat</span>
           </div>
           <div className="hidden md:block">
             <h2 className="text-xl font-semibold text-slate-800 capitalize">
